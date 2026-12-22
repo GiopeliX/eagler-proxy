@@ -19,5 +19,5 @@ ip_foward: false
 servers:
   lobby:
     motd: '&aServer Eaglercraft'
-    address: Pio-X-SMP.aternos.me:34977
+    address: maltese.aternos.host:34977
     restricted: false
