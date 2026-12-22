@@ -1,0 +1,9 @@
+listener_01:
+  address: 0.0.0.0:8080
+  max_players: 20
+  motd:
+    - "&aServer Eaglercraft"
+    - "&7Connesso ad Aternos"
+  ratelimit:
+    enable: true
+  forward_ip: false
