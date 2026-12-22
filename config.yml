@@ -1,5 +1,5 @@
 listeners:
-- query_port: 8080
+- query_port: 25577
   motd: '&aServer Eaglercraft'
   tab_list: GLOBAL_PING
   query_enabled: false
