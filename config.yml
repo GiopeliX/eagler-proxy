@@ -15,6 +15,7 @@ listeners:
   tab_size: 60
   force_default_server: true
 online_mode: false
+ip_foward: false 
 servers:
   lobby:
     motd: '&aServer Eaglercraft'
